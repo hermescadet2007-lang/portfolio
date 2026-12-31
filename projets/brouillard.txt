@@ -1,0 +1,17 @@
+titre: Brouillard
+catégorie: Photo
+date: 2 décembre 2026
+couverture: brouillard-6.webp
+---
+Ça commence à Charpennes, à Lyon. Je sors du métro et je vois cette ville dans le brouillard. Ça me fait penser à une ville soviétique, un peu dystopique, avec ses bâtiments en béton. Deux ou trois lumières percent malgré tout, et ça donne un effet un peu cyberpunk.
+
+J'ai continué à prendre des photos tout au long de mon trajet en T1, jusqu'à IUT Feyssine. J'ai trouvé ça incroyable : un monde plongé dans le brouillard, brutaliste, dystopique. Sur certaines photos, il n'y a personne, et on se dit : « Mais waouh ! »
+
+image: brouillard-8.webp
+image: brouillard-7.webp
+image: brouillard-6.webp
+image: brouillard-4.webp
+image: brouillard-5.webp
+image: brouillard-3.webp
+image: brouillard-1.webp
+image: brouillard-2.webp

@@ -1,0 +1,13 @@
+titre: Foudre
+catégorie: Photo
+couverture: foudre-8.webp
+---
+Pour ces photos d'éclairs, j'ai d'abord filmé le ciel en attendant patiemment qu'un éclair le traverse. J'ai ensuite capturé l'image au moment précis où il illuminait la scène.
+
+J'aime la force de ces images : un ciel chargé, déchiré par des traits de lumière éphémères.
+
+image: foudre-8.webp
+image: foudre-3.webp
+image: foudre-4.webp
+image: foudre-6.webp
+image: foudre-1.webp

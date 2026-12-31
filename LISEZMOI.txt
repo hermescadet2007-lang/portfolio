@@ -1,0 +1,24 @@
+CHANGER LES COULEURS
+Ouvre couleurs.css. Tout est là : une ligne par couleur.
+
+AJOUTER UN PROJET
+1. Mets tes images dans le dossier images (idéalement moins de 300 Ko chacune).
+2. Copie un fichier du dossier projets, par exemple terrarium.txt, et renomme-le : mon-projet.txt
+   (minuscules, sans accent ni espace).
+3. Change le titre, la catégorie, le texte et les noms d'images.
+4. Ajoute une ligne « mon-projet » dans projets/liste.txt. L'ordre de la liste est l'ordre du site.
+
+LES LIGNES POSSIBLES EN HAUT D'UN PROJET
+titre, catégorie, date, technique
+couverture : l'image de la grille
+taille : normal, haut ou grand (la place dans la grille)
+cadrage : 50% 20% (la partie de l'image à garder visible)
+
+SOUS LES TROIS TIRETS
+Du texte normal. Une ligne vide change de paragraphe.
+# Un sous-titre
+image: nom.webp | légende facultative
+
+Une nouvelle catégorie crée automatiquement son bouton de filtre.
+Pour voir le site sur ton ordinateur, il faut un petit serveur local : les projets
+ne se chargent pas en ouvrant index.html par un double-clic.

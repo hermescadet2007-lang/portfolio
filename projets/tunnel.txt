@@ -1,0 +1,13 @@
+titre: Biennale, aux Grandes Locos
+catégorie: Photo
+date: Lyon, 2024
+couverture: tunnel.webp
+---
+Ce tunnel m'évoque à la fois un tunnel de la mort et un tunnel de la naissance. Il me fait aussi penser au passage en hyperespace dans Star Wars, avec ses lignes de lumière qui semblent s'étirer à l'infini.
+
+image: tunnel.webp
+
+La photo des lavabos donne l'impression d'un espace infini, où les formes se reproduisent sans fin.
+
+image: lavabos-1.webp
+image: lavabos-2.webp

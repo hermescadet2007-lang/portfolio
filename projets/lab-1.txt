@@ -1,0 +1,19 @@
+titre: Architectures et motifs
+catégorie: Graphisme
+date: octobre 2024
+technique: Illustrator
+couverture: lab-3.webp
+---
+À partir d'images d'architecture, j'ai recréé des compositions en couleur pour travailler les nuances, les contrastes et leur effet sur l'ambiance d'un lieu.
+
+image: lab-3.webp
+image: lab-2.webp
+image: lab-4.webp
+image: lab-1.webp
+
+# Motifs
+Trois motifs inspirés de Star Wars : le plastron de Dark Vador et les éclairages muraux des bases impériales, puis l'univers de The Mandalorian.
+
+image: lab-5.webp
+image: lab-6.webp
+image: lab-7.webp

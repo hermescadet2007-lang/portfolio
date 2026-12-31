@@ -1,0 +1,14 @@
+titre: Bijou de sac
+catégorie: Volume
+technique: fimo, paracorde, perle en bois, anneau de clé
+date: décembre 2026
+couverture: bijou-de-sac.webp
+---
+Une breloque à accrocher à un sac ou à des clés : deux disques en fimo peints de rayons verts et bleus, une perle en bois jaune, de la paracorde bleu clair nouée et un anneau de clé.
+
+Les motifs s'inspirent d'un dessin de @les3brindilles, que l'on retrouve sur cette page.
+
+lien: @les3brindilles sur Instagram | https://www.instagram.com/les3brindilles/
+
+image: bijou-de-sac.webp | Le bijou de sac
+image: bijou-inspiration.webp | Le dessin de @les3brindilles qui a inspiré le bijou

@@ -1,0 +1,9 @@
+titre: Affiches Tumo
+catégorie: Graphisme
+technique: Figma
+couverture: affiche-ete.webp
+---
+Deux créations réalisées pendant les ateliers Tumo. La première est une affiche sur l'été, avec une composition épurée. La seconde est une couverture de magazine consacrée à l'architecture.
+
+image: affiche-ete.webp | The sun is summer
+image: poutre.webp | Poutre

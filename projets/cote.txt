@@ -1,0 +1,10 @@
+titre: Bords de mer
+catégorie: Photo
+date: 2025 et 2026
+couverture: cote-1.webp
+---
+L'Atlantique un premier janvier, puis la Méditerranée derrière les collines du Var.
+
+image: cote-1.webp
+image: cote-2.webp
+image: cote-3.webp

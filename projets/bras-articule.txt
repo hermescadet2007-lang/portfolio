@@ -1,0 +1,9 @@
+titre: Bras articulé et oiseau
+catégorie: Volume
+technique: carton et mousse
+couverture: bras.webp
+---
+Un bras articulé avec sa main en carton, et un oiseau sculpté dans de la mousse. Je les ai réalisés sans tutoriel, avec l'aide précieuse de mon père, qui m'a appris les bases de la sculpture.
+
+image: bras.webp
+image: oiseau-mousse.webp

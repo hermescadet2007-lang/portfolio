@@ -1,0 +1,11 @@
+titre: Cluny dans la brume
+catégorie: Photo
+date: novembre 2024
+couverture: cluny-1.webp
+---
+L'abbaye de Cluny, en Bourgogne. Ce jour de novembre, ses clochers disparaissent dans le brouillard. Puis le ciel se dégage et la perspective des allées revient.
+
+image: cluny-1.webp
+image: cluny-2.webp
+image: cluny-3.webp
+image: cluny-4.webp

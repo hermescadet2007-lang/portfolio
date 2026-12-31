@@ -1,0 +1,59 @@
+titre: Berlin
+catégorie: Photo
+date: août 2026
+couverture: berlin-1.webp
+---
+Des coupoles, des tours, du béton et de grands ciels : un été à Berlin, vu par son architecture.
+
+C'était la première fois que j'y allais, et son architecture m'a tout de suite marqué : très moderne, avec des formes que je ne retrouve pas à Lyon, par exemple.
+
+Et puis il y a le ciel. Sur chaque photo, les nuages sont incroyables, par leur absence, leur présence ou leur volume. Ce bleu, tout le temps, face au gris de la ville : j'ai trouvé ça époustouflant.
+
+# La gare centrale
+La gare m'a beaucoup marqué. Il y a cette coupole en verre magnifique, d'où l'on voit la ville et ses lumières. Tout est en hauteur, et j'avais l'impression que la gare descendait sous terre. On s'y perdait, c'était vraiment impressionnant.
+
+La nuit, avec les écrans, les travaux, les lampadaires et la grande tour DB, la compagnie ferroviaire allemande, l'atmosphère devient un peu cyberpunk.
+
+image: berlin-1.webp | La ville vue à travers la verrière
+image: berlin-5.webp | La tour DB et les travaux
+
+# Le Reichstag
+Le dôme est incroyable. Avec les miroirs au centre, il crée un effet d'ombre et de lumière magnifique. Une spirale tourne tout autour pour monter jusqu'en haut, où s'ouvre un puits de lumière. Je ne sais pas pourquoi, mais il me fait presque penser à un réacteur de fusion nucléaire.
+
+image: berlin-2.webp | Dans la coupole
+image: berlin-25.webp | Le cône de miroirs
+image: berlin-3.webp | La coupole, vue du toit
+image: berlin-4.webp | Sur le toit
+
+# Autour du Zoo
+image: berlin-11.webp
+image: berlin-12.webp
+image: berlin-13.webp
+image: berlin-14.webp
+image: berlin-15.webp | L'église du Souvenir
+
+# Potsdamer Platz
+image: berlin-16.webp
+image: berlin-17.webp
+image: berlin-18.webp
+
+# Façades et formes
+L'architecture change d'un moment à l'autre : d'un côté des bâtiments très ronds, ultra futuristes, de l'autre des formes plus rétrofuturistes. D'autres sont très carrés, mais avec de la couleur.
+
+image: berlin-23.webp | Marie-Elisabeth-Lüders-Haus, au bord de la Spree
+image: berlin-19.webp
+image: berlin-20.webp
+image: berlin-21.webp
+image: berlin-22.webp | Hansaviertel
+image: berlin-24.webp
+image: berlin-6.webp | Kino International
+image: berlin-7.webp | Une entrée d'immeuble
+
+# La ville
+En plein milieu, la tour de télévision : un pic qui vient toucher les nuages, toucher le ciel, et qui donne cette impression de hauteur.
+
+image: berlin-26.webp | La tour de télévision
+image: berlin-27.webp
+image: berlin-28.webp
+image: berlin-9.webp | Une station de métro
+image: berlin-10.webp | L'ancien aéroport de Tempelhof

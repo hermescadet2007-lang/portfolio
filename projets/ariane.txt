@@ -1,0 +1,10 @@
+titre: Ariane 5
+catégorie: Photo
+date: novembre 2024
+couverture: ariane-1.webp
+---
+L'Ariane 5 grandeur nature de la Cité de l'espace, à Toulouse, photographiée d'en bas pour ne garder que ses volumes.
+
+image: ariane-1.webp
+image: ariane-2.webp
+image: ariane-3.webp

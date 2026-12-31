@@ -1,0 +1,18 @@
+titre: Dessins sur iPad
+catégorie: Dessin
+technique: Procreate
+couverture: ville.webp
+---
+# Ville isométrique
+
+J'aime bien dessiner des villes. D'habitude, je suis plus dans l'idée de la ville cyberpunk, et là j'avais envie de changer : dessiner une ville moderne, un peu utopique, mais malgré tout pas si réaliste que ça. Un peu comme un cube de ville.
+
+Vus en perspective isométrique, tours, arcades, passerelles, hublots et toits rouges s'emboîtent comme un jeu de construction.
+
+image: ville.webp | Ville isométrique, octobre 2025
+
+# Portrait
+
+Un portrait inspiré de Satoru Gojo, personnage du manga Jujutsu Kaisen. Je l'ai redessiné à ma façon, en blanc sur noir, et c'est devenu ma photo de profil.
+
+image: portrait-etoiles.webp | Portrait inspiré de Satoru Gojo (Jujutsu Kaisen)

@@ -1,0 +1,20 @@
+titre: Musée juif de Berlin
+catégorie: Photo
+date: août 2026
+couverture: musee-juif-3.webp
+---
+Dans le musée dessiné par Daniel Libeskind, l'architecture raconte l'absence : des murs de béton nus, des angles aigus, des espaces laissés vides.
+
+# La Tour de l'Holocauste
+Une pièce haute et froide, presque noire. La lumière n'entre que par une fente, tout en haut.
+
+image: musee-juif-3.webp
+image: musee-juif-2.webp
+image: musee-juif-4.webp
+image: musee-juif-5.webp
+image: musee-juif-6.webp
+
+# Les vides et la façade
+image: musee-juif-1.webp
+image: musee-juif-8.webp
+image: musee-juif-7.webp

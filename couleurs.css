@@ -1,0 +1,33 @@
+/* ============================================================
+   LES COULEURS DU SITE : tout se règle ici, nulle part ailleurs.
+   Change un code couleur, enregistre, recharge la page.
+   ============================================================ */
+:root {
+  --noir:    #0B0B0F;
+  --acier:   #6E6E7A;
+  --clair:   #E6E6E8;
+  --blanc:   #FAFAFA;
+  --violet:  #8030D8;
+  --chrome:  linear-gradient(118deg, #8A8A8E 0%, #77777F 32%, #C4C4C9 58%, #FAFAFA 76%, #B4B4BA 100%);
+}
+
+/* Version verte */
+:root[data-couleur="vert"] {
+  --principale:     #C0FF00;  /* la couleur dominante */
+  --sur-principale: #0B0B0F;  /* le texte posé dessus */
+  --spray:          #8030D8;  /* le coup de bombe de l'accueil */
+  --ascii-fond:     #0B0B0F;  /* image en caractères : le fond */
+  --ascii-encre:    #C0FF00;  /* image en caractères : les signes */
+}
+
+/* Version bleue */
+:root[data-couleur="bleu"] {
+  --principale:     #0A3CFF;
+  --sur-principale: #FAFAFA;
+  --spray:          #0B0B0F;
+  --ascii-fond:     #0A3CFF;
+  --ascii-encre:    #FAFAFA;
+}
+
+/* Pour choisir la version de départ : première ligne de index.html,
+   data-couleur="vert" ou data-couleur="bleu". */

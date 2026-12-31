@@ -1,0 +1,11 @@
+titre: Décors de colonie
+catégorie: Collectif
+couverture: bateau-pirate.webp
+---
+Pendant une colonie de vacances, j'ai aidé les animateurs à créer des décors pour les journées à thème, dont ce bateau pirate.
+
+image: bateau-pirate.webp
+
+L'affiche de soutien a été réalisée par les enfants pour leur équipe. Je les ai accompagnés dans leur création.
+
+image: affiche-equipe.webp

@@ -1,0 +1,12 @@
+titre: Cité cyberpunk
+catégorie: Minecraft
+couverture: cyberpunk-2.webp
+---
+J'ai commencé par une base rectangulaire faite de blocs variés pour donner de la texture, puis je l'ai « sculptée » pour lui apporter du relief et du caractère.
+
+J'ai ensuite ajouté des lumières vives, des tuyaux et d'autres détails typiques du style cyberpunk.
+
+image: cyberpunk-2.webp
+image: cyberpunk-1.webp
+image: cyberpunk-3.webp
+image: cyberpunk-4.webp

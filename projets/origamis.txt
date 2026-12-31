@@ -1,0 +1,12 @@
+titre: Origamis
+catégorie: Volume
+technique: papier
+couverture: origami-vert.webp
+---
+Je pratique l'origami depuis mon plus jeune âge. J'aime transformer une simple feuille plate en un volume : un animal, un sujet, une forme complexe. C'est un processus à la fois créatif et apaisant.
+
+Pendant un an, j'en ai aussi fait chaque semaine en atelier.
+
+image: origami-vert.webp
+image: souris.webp
+image: scarabee.webp

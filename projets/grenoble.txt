@@ -1,0 +1,10 @@
+titre: Grenoble, la nuit
+catégorie: Photo
+date: septembre 2026
+couverture: grenoble-1.webp
+---
+La ville qui s'allume à la tombée de la nuit : les quais de l'Isère, puis les grandes avenues tracées en lignes de lumière, vues depuis la Bastille.
+
+image: grenoble-3.webp
+image: grenoble-1.webp
+image: grenoble-2.webp

@@ -1,0 +1,13 @@
+titre: Ciels et toits de Paris
+catégorie: Photo
+date: 2024
+couverture: nuage-4.webp
+---
+Les nuages semblent presque prendre vie, comme des vagues géantes qui dévalent un océan invisible. Des sculptures célestes en perpétuelle évolution.
+
+image: nuage-4.webp
+image: nuage-2.webp
+image: nuage-6.webp
+image: paris.webp
+image: nuage-3.webp
+image: nuage-1.webp

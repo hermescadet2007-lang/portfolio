@@ -1,0 +1,14 @@
+titre: Lyon, la nuit
+catégorie: Photo
+date: 2023 et 2024
+couverture: tour-crayon.webp
+---
+La tour Crayon, à la Part-Dieu, prend un air cyberpunk avec ses lumières, son ciel gris sans étoiles et l'atmosphère pluvieuse.
+
+image: tour-crayon.webp
+
+# Fête des Lumières
+Des jeux de lumière presque magiques, comme une lumière venue des cieux pour nous guider.
+
+image: lumieres-1.webp
+image: lumieres-2.webp

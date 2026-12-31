@@ -1,0 +1,31 @@
+titre: Angry Frog
+catégorie: Graphisme
+technique: interface de launcher
+couverture: angry-frog-v1-boutique.webp
+vedette: oui
+---
+Angry Frog est un launcher : une seule fenêtre pour retrouver ses jeux, les télécharger et les lancer. J'ai eu envie de le créer pour simplifier tout ça. Le but : que ce soit clair pour tout le monde, sans avoir besoin de tout comprendre pour s'en servir.
+
+On est deux sur ce projet et on partage toutes les idées. Je m'occupe uniquement du design, et mon binôme de la partie technique : la programmation, le téléchargement des jeux. J'ai aussi demandé à mes amis leur avis sur le design, qui existe en deux versions.
+
+# V2
+La première version n'a pas plu à notre groupe : trop enfantine, sans doute trop flashy. Moi, elle me plaisait beaucoup, et je me voyais mal la modifier. J'ai donc préféré l'oublier et repartir de zéro.
+
+On était partis d'un truc presque maximaliste, avec des couleurs flashy. Pourquoi ne pas aller à l'opposé ? On est revenus au minimalisme, avec une inspiration : les interfaces d'Evangelion. On a gardé le logo, que j'ai dessiné.
+
+Des hexagones blancs sur fond noir : chaque jeu devient un symbole, et l'hexagone choisi grandit.
+
+image: angry-frog-v2-accueil.webp | Accueil
+image: angry-frog-v2-jeu.webp | Un jeu ouvert
+
+# V1
+Pour cette première version, je voulais une interface vraiment inspirée du jeu Marathon. Son esthétique m'avait beaucoup marqué, et je rêvais d'y jouer, mais mon PC n'était pas assez puissant. Le jaune fluo et le violet viennent de là.
+
+La typographie en points vient de Nothing, une marque qui m'inspire beaucoup. Pour les fenêtres des jeux, je me suis inspiré du Liquid Glass d'Apple.
+
+image: angry-frog-v1-boutique.webp | Frog shop
+image: angry-frog-v1-telechargement.webp | Téléchargement en cours
+image: angry-frog-v1-minecraft.webp | Fiche de jeu, Minecraft
+image: angry-frog-v1-hytale.webp | Fiche de jeu, Hytale
+image: angry-frog-v1-reglages.webp | Réglages
+image: angry-frog-v1-compte.webp | Compte

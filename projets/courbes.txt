@@ -1,0 +1,12 @@
+titre: Béton, verre et lumière
+catégorie: Photo
+date: 2024 à 2026
+couverture: courbes-1.webp
+---
+Des bâtiments croisés en chemin, choisis pour leur rythme : des vagues, des alvéoles, des lignes qui se répètent.
+
+image: courbes-1.webp | Gare de Liège-Guillemins, Belgique
+image: courbes-2.webp | Les Horizons, Rennes
+image: courbes-3.webp | Les Horizons, vus du pied
+image: courbes-4.webp | Lyon, la nuit
+image: courbes-5.webp | Lyon, en fin de journée

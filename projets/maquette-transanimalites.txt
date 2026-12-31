@@ -1,0 +1,34 @@
+titre: Maquette Trans­animalités
+catégorie: Volume
+date: avril 2025
+technique: maquette, impression 3D
+couverture: maquette-1.webp
+---
+La maquette d'une exposition, imaginée pour l'épreuve plastique du concours d'entrée de l'EESAB, l'école d'art de Rennes.
+
+# Le sujet
+En 2065, un virus fait naître des êtres hybrides. Il fallait imaginer un dispositif qui aide l'humain, le non-humain et l'hybride à mieux se rencontrer, et où chacun découvre le point de vue de l'autre.
+
+# Mon idée
+Le racisme et les discriminations viennent souvent de la méconnaissance de l'autre. J'ai donc imaginé une exposition où les espèces viennent apprendre à se connaître. Chacune entre de son côté et suit son propre parcours.
+
+# La bulle
+Au milieu de l'exposition, le visiteur met un casque qui capte ses émotions, puis entre dans une sphère tapissée d'écrans LED. En face de lui, quelqu'un de l'autre espèce, qu'il n'a jamais rencontré.
+
+Une IA transforme les émotions de chacun en couleurs et en formes, qui s'affichent tout autour d'eux. Pendant cinq minutes au plus, chacun découvre ce que l'autre ressent.
+
+# La sortie
+On débouche ensuite dans un grand espace, avec des sculptures et des objets d'art créés en binôme par un artiste humain et un artiste de l'autre espèce.
+
+# Les lettres sur la maquette
+H, c'est l'humain. H⁺, c'est l'autre espèce : des humains augmentés. Chaque entrée porte sa lettre. À la sortie, les deux se sont rencontrés : H × H⁺ = H²⁺.
+
+image: maquette-1.webp
+image: maquette-2.webp
+image: maquette-3.webp
+image: maquette-4.webp
+image: maquette-5.webp
+image: dome-1.webp
+image: dome-2.webp
+image: dome-impression.webp | Le dôme sur le plateau de l'imprimante 3D
+image: murs-impression.webp | Une impression à plat du plan des murs

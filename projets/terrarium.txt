@@ -1,0 +1,12 @@
+titre: Terrarium
+catégorie: Volume
+date: 2023
+couverture: terrarium.webp
+---
+J'ai réalisé ce terrarium pour ma grand-mère. La verrerie me faisait penser à une ampoule, ce qui m'a donné l'idée d'une lampe avec un arbre à l'intérieur.
+
+J'ai sculpté un bouchon en bois et j'y ai intégré des LED pour éclairer la plante, au-dessus d'un sol recouvert de mousse.
+
+objet3d: terrarium | Fais glisser le terrarium pour le tourner. Modèle 3D refait d'après une photo et une vidéo ; les feuilles sont placées à peu près.
+
+image: terrarium.webp

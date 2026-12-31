@@ -1,0 +1,13 @@
+titre: Temple d'Athéna
+catégorie: Minecraft
+couverture: temple-1.webp
+---
+Un temple d'inspiration grecque. Je me suis d'abord renseigné sur l'architecture des temples : les deux rangées de colonnes à l'entrée, le fronton triangulaire, la statue d'Athéna au centre.
+
+Dans une première version, les colonnes étaient entièrement blanches et l'ensemble paraissait monotone. J'ai ajouté des touches de bleu, puis essayé un fronton doré que j'ai abandonné, avant d'arriver à ce résultat.
+
+image: temple-5.webp
+image: temple-1.webp
+image: temple-2.webp
+image: temple-3.webp
+image: temple-4.webp

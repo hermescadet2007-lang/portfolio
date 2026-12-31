@@ -1,0 +1,16 @@
+titre: Tasse bleue
+catégorie: Volume
+technique: peinture sur céramique
+date: octobre 2026
+couverture: tasse-1.webp
+---
+Je n'ai pas modelé cette tasse en céramique, mais c'est moi qui l'ai peinte. Je me suis inspiré à la fois de l'espace et des fonds marins.
+
+Le dégradé, c'est un peu toi, au fond de l'eau, qui regardes la surface et vois la lumière du soleil : les derniers rayons qui arrivent à traverser toutes ces couches d'eau. De l'autre côté, les points blancs font penser à un ciel étoilé, ou à un fond tacheté de poissons dont les écailles reflètent la lumière.
+
+objet3d: tasse-3d.webp | Fais glisser la tasse pour la tourner. Le dessin vient des photos de la vraie tasse.
+
+image: tasse-1.webp
+image: tasse-3.webp
+image: tasse-2.webp
+image: tasse-4.webp

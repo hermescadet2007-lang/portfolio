@@ -1,0 +1,13 @@
+titre: Vu d'avion
+catégorie: Photo
+date: 2025 et 2026
+couverture: avion-1.webp
+---
+Au-dessus de l'Irlande un matin de décembre, puis au-dessus d'une mer de nuages en juin.
+
+image: avion-1.webp
+image: avion-2.webp
+image: avion-3.webp
+image: avion-4.webp
+image: avion-5.webp
+image: avion-6.webp

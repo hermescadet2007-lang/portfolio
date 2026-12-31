@@ -1,0 +1,20 @@
+titre: Monde moddé
+catégorie: Minecraft
+technique: Mekanism, Create, Chisel
+date: mai-juin 2025
+couverture: monde-1.webp
+---
+Un monde construit avec des mods, principalement Mekanism, Create et Chisel, et capturé surtout de nuit, quand les lanternes et les fleurs lumineuses dessinent le paysage.
+
+Tout ce qu'on voit sur ces images, je l'ai construit tout seul.
+
+# La tour et ses serres
+image: monde-1.webp
+image: monde-2.webp
+image: monde-3.webp
+image: monde-4.webp
+image: monde-5.webp
+
+# Les alentours
+image: monde-13.webp
+image: monde-15.webp

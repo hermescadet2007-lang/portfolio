@@ -1,0 +1,50 @@
+titre: Irlande
+catégorie: Photo
+date: 2025 et 2026
+couverture: irlande-3.webp
+---
+Pendant mon année de césure, j'ai passé six mois en Irlande. J'en ai rapporté des falaises, des plages immenses, des ciels qui changent tout le temps et quelques bâtiments.
+
+Ce voyage m'a marqué profondément. Je suis parti avec un anglais terrible, j'avais énormément de mal à le parler. Nouveau pays, nouvelle culture, nouvelle langue, nouvelle ville : je perdais tous mes points d'accroche, et ça m'a beaucoup stressé.
+
+Mais ça m'a permis de découvrir une autre culture et des gens incroyables. Une anecdote toute simple : un jour, j'ai failli rater mon bus pour rentrer. Il était déjà en train de partir. J'ai fait signe que je voulais monter, il s'est arrêté et il m'a laissé monter.
+
+J'étais logé à Limerick. Le matin, j'avais cours à l'université, et l'après-midi j'étais libre. J'ai donc pas mal voyagé pour explorer l'Irlande.
+
+# Les falaises de Moher
+Qu'il fasse beau ou vraiment mauvais, l'Irlande m'a marqué partout. Sur les falaises, le vent était impressionnant, et malgré tout le paysage était époustouflant.
+
+Les nuages créent des ombres et des lumières : sur certaines photos, on dirait presque une illumination divine sur la mer. Sur d'autres, ils ont un volume impressionnant, qu'on arrive à voir même en image.
+
+Sur les photos, la mer n'a pas l'air si agitée. Pourtant, sur place, quand une vague s'écrasait sur la falaise, les gouttes remontaient toute la paroi jusqu'à nous.
+
+image: irlande-3.webp
+image: irlande-2.webp
+image: irlande-1.webp
+image: irlande-4.webp
+image: irlande-5.webp
+
+# La côte ouest
+Une plage qui ne s'arrêtait quasi jamais, avec des nuages toujours aussi impressionnants. On a eu beau temps, et ce jour-là c'était presque miraculeux. Le gris du sable part vers le bleu de la mer, puis se radoucit avec le bleu du ciel.
+
+Et il y a le vert des champs, vraiment époustouflant. L'herbe était parfois vert fluo, un vert si fort qu'il agressait presque les yeux.
+
+La mer, parfois presque déchaînée, donnait des paysages magnifiques. Et le brouillard créait une profondeur alors qu'on ne voyait quasi rien, un suspense : on se demandait vraiment ce qu'il y avait au fond. Et puis ces rochers en plein milieu de la mer, comme des mini-îles : je trouve ça très poétique.
+
+image: irlande-7.webp | Plage d'Inch
+image: irlande-8.webp | Plage d'Inch
+image: irlande-10.webp | Péninsule de Dingle
+image: irlande-9.webp
+image: irlande-11.webp
+image: irlande-6.webp | Doolin
+image: irlande-12.webp | Ballybunion
+image: irlande-13.webp | Connemara
+
+# En ville
+À Dublin, j'ai vu une architecture en briques qui, malgré tout, fait vachement moderne. Et aussi une architecture très brutaliste, avec la bibliothèque de Trinity College.
+
+image: irlande-14.webp | Bibliothèque Eavan Boland, Trinity College, Dublin
+image: irlande-16.webp | Le Spire, Dublin
+image: irlande-15.webp | La brasserie Guinness, Dublin
+image: irlande-17.webp | Cork
+image: irlande-18.webp | Université de Limerick
